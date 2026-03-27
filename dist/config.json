@@ -1,0 +1,163 @@
+{
+    "settings": {
+        "window_width": 600,
+        "window_height": 450,
+        "font_family": "Microsoft YaHei",
+        "font_fallback": [
+            "Microsoft YaHei",
+            "SimHei",
+            "Arial Unicode MS",
+            "Segoe UI"
+        ],
+        "font_size": 10,
+        "log_max_lines": 100,
+        "default_browser_url": "https://www.baidu.com"
+    },
+    "apps": {
+        "notepad": {
+            "name": "记事本",
+            "path": "notepad.exe"
+        },
+        "calculator": {
+            "name": "计算器",
+            "path": "calc.exe"
+        },
+        "cmd": {
+            "name": "命令提示符",
+            "path": "cmd.exe"
+        },
+        "explorer": {
+            "name": "文件资源管理器",
+            "path": "explorer.exe"
+        },
+        "clock": {
+            "name": "时钟",
+            "path": "timedate.cpl"
+        },
+        "control": {
+            "name": "控制面板",
+            "path": "control.exe"
+        },
+        "devmgmt": {
+            "name": "设备管理器",
+            "path": "devmgmt.msc"
+        },
+        "diskmgmt": {
+            "name": "磁盘管理",
+            "path": "diskmgmt.msc"
+        },
+        "taskmgr": {
+            "name": "任务管理器",
+            "path": "taskmgr.exe"
+        },
+        "regedit": {
+            "name": "注册表编辑器",
+            "path": "regedit.exe"
+        },
+        "msconfig": {
+            "name": "系统配置",
+            "path": "msconfig.exe"
+        },
+        "mspaint": {
+            "name": "画图",
+            "path": "mspaint.exe"
+        },
+        "wordpad": {
+            "name": "写字板",
+            "path": "wordpad.exe"
+        },
+        "magnify": {
+            "name": "放大镜",
+            "path": "magnify.exe"
+        },
+        "osk": {
+            "name": "屏幕键盘",
+            "path": "osk.exe"
+        },
+        "mstsc": {
+            "name": "远程桌面连接",
+            "path": "mstsc.exe"
+        },
+        "eventvwr": {
+            "name": "事件查看器",
+            "path": "eventvwr.msc"
+        },
+        "services": {
+            "name": "服务",
+            "path": "services.msc"
+        },
+        "secpol": {
+            "name": "本地安全策略",
+            "path": "secpol.msc"
+        },
+        "compmgmt": {
+            "name": "计算机管理",
+            "path": "compmgmt.msc"
+        }
+    },
+    "auto_apps": {
+        "BandiView": "D:\\Software\\System_Util\\BandiView\\BandiView.exe",
+        "ATK HUB3.1.5": "C:\\Program Files\\ATK HUB\\ATK HUB.exe",
+        "DataGrip": "D:\\Software\\IoT_Tools\\DataGrip 2025.3.5\\bin\\datagrip64.exe",
+        "Fender Studio Pro 8": "D:\\Software\\Design\\Fender\\Studio Pro 8\\Studio Pro.exe",
+        "Firefox": "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+        "Navicat": "D:\\Software\\IoT_Tools\\Navicat Premium Lite 17\\navicat.exe",
+        "PyCharm": "D:\\Software\\Dev_Core\\PyCharm 2025.3.3\\bin\\pycharm64.exe",
+        "SQLyog": "D:\\Software\\IoT_Tools\\SQLyog Community\\SQLyogCommunity.exe",
+        "雀魂麻将": "D:\\Games\\Steam\\steamapps\\common\\MahjongSoul\\Jantama_MahjongSoul.exe",
+        "OBS Studio": "D:\\Games\\Steam\\steamapps\\common\\OBS Studio\\bin\\64bit\\obs64.exe",
+        "Godot Engine": "D:\\Games\\Steam\\steamapps\\common\\Godot Engine\\godot.windows.opt.tools.64.exe",
+        "Dota 2": "D:\\Games\\Steam\\steamapps\\common\\dota 2 beta\\game\\bin\\win64\\dota2.exe",
+        "Slay the Spire": "D:\\Games\\Steam\\steamapps\\common\\SlayTheSpire\\SlayTheSpire.exe",
+        "Epic Games": "D:\\Games\\Epic_Launcher\\Epic Games\\Launcher\\Engine\\Binaries\\Win64\\EpicGamesLauncher.exe",
+        "CC Switch": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\CC Switch\\cc-switch.exe",
+        "夸克网盘": "D:\\Software\\System_Util\\Quark\\quark.exe",
+        "Notion": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Notion\\Notion.exe",
+        "Obsidian": "D:\\Software\\Office\\Obsidian\\Obsidian.exe",
+        "Kindle Previewer 3": "D:\\Software\\System_Util\\Kindle Previewer 3\\Kindle Previewer 3.exe",
+        "Trae CN": "D:\\Software\\Dev_Core\\Trae CN\\Trae CN.exe",
+        "Xshell 8": "D:\\Software\\IoT_Tools\\Xshell8\\NsRDP.exe",
+        "雷电模拟器": "D:\\Games\\Local_Games\\LDPlayer9\\dnplayer.exe",
+        "Edge": "C:\\Program Files (x86)\\Microsoft\\EdgeWebView\\Application\\146.0.3856.78\\msedge_pwa_launcher.exe",
+        "QQ": "D:\\Software\\Office\\QQ\\QQ.exe",
+        "WeGame": "D:\\Games\\WeGame\\wegame.exe",
+        "Origin": "C:\\Program Files\\AntiCheatExpert\\ACE-Service64.exe",
+        "SGuard": "C:\\Program Files\\AntiCheatExpert\\SGuard\\x64\\SGuard64.exe",
+        "Calibre2": "C:\\Program Files\\Calibre2\\calibre-complete.exe",
+        "Internet Explorer": "C:\\Program Files\\Internet Explorer\\ExtExport.exe",
+        "ETW Host": "C:\\Program Files\\JetBrains\\ETW Host\\16\\JetBrains.Etw.Collector.Host.exe",
+        "Microsoft Office": "C:\\Program Files\\Microsoft Office\\root\\Office16\\officeappguardwin32.exe",
+        "root": "C:\\Program Files\\Microsoft Office\\root\\Office16\\officeappguardwin32.exe",
+        "ClientX64": "C:\\Program Files\\Microsoft Office 15\\ClientX64\\OfficeClickToRun.exe",
+        "Node.js": "C:\\Program Files\\nodejs\\node.exe",
+        "FrameViewSDK": "C:\\Program Files\\NVIDIA Corporation\\FrameViewSDK\\nvfvsdksvc_x64.exe",
+        "NVIDIA App": "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\7z.exe",
+        "Sphere Manager": "C:\\Program Files\\TEAM R2R\\Sphere Manager\\SphereManager.exe",
+        "Windows Defender": "C:\\Program Files\\Windows Defender\\MpCmdRun.exe",
+        "Offline": "C:\\Program Files\\Windows Defender\\Offline\\OfflineScannerShell.exe",
+        "Classification": "C:\\Program Files\\Windows Defender Advanced Threat Protection\\Classification\\SenseCE.exe",
+        "Windows Mail": "C:\\Program Files\\Windows Mail\\wab.exe",
+        "WindowsApps": "C:\\Program Files\\WindowsApps\\Microsoft.DesktopAppInstaller_1.28.220.0_x64__8wekyb3d8bbwe\\AppInstaller.exe",
+        "TeamViewer": "C:\\Program Files\\WindowsApps\\Bandisoft.com.15700C60EE320_7.42.34.0_x64__dytvnjx3s1h08\\bin\\Arkview.x64.exe",
+        "百度网盘": "C:\\Program Files\\WindowsApps\\NVIDIACorp.NVIDIAControlPanel_8.1.969.0_x64__56jybvy8sckqj\\nvcplui.exe",
+        "VSCode": "C:\\Program Files\\WindowsApps\\OpenAI.Codex_26.325.2171.0_x64__2p2nqsd0c76g0\\app\\resources\\codex-command-runner.exe",
+        "Battle.net": "C:\\Program Files (x86)\\Battle.net\\Battle.net Launcher.exe",
+        "Battle.net.16125": "C:\\Program Files (x86)\\Battle.net\\Battle.net.16125\\GameSessionMonitor.exe",
+        "Battle.net.17296": "C:\\Program Files (x86)\\Battle.net\\Battle.net.17296\\GameSessionMonitor.exe",
+        "{4E3C6853-2BAC-4D1D-AD22-D820D0426FE0}": "C:\\Program Files (x86)\\InstallShield Installation Information\\{4E3C6853-2BAC-4D1D-AD22-D820D0426FE0}\\setup.exe",
+        "MPC-HC64": "C:\\Program Files (x86)\\K-Lite Codec Pack\\MPC-HC64\\mpc-hc64.exe",
+        "yxq_nethelper": "C:\\Program Files (x86)\\yxq_nethelper\\VersionCollect.exe",
+        ".gemini": "C:\\Users\\Administrator\\.gemini\\tmp\\bin\\rg.exe",
+        "BT_DFU_Tool": "C:\\ProgramData\\BT_DFU_Tool\\DFU.exe",
+        "Downloads": "D:\\Backup\\Downloads\\Fender - Studio Pro 8 v8.0.3 [R2R]\\Network Block Runtime\\Setup Network Block Runtime v2.3.0.exe",
+        "Environment": "D:\\Environment\\Compilers\\MinGW\\bin\\addr2line.exe",
+        "Compilers": "D:\\Environment\\Compilers\\MinGW\\bin\\addr2line.exe",
+        "OfficeToolPlus": "D:\\Environment\\OfficeToolPlus\\Office Tool Plus.Console.exe",
+        "Blizzard": "D:\\Games\\Blizzard\\Overwatch\\_retail_\\BlizzardBrowser\\BlizzardBrowser.exe",
+        "Game_Tools": "D:\\Games\\Game_Tools\\AFA.exe",
+        "Software": "D:\\Software\\Dev_Core\\Git\\Git\\mingw64\\bin\\lzmainfo.exe",
+        "IoT_Tools": "D:\\Software\\IoT_Tools\\Android\\bin\\launcher.exe",
+        "Windows Photo Viewer": "C:\\Program Files\\Windows Photo Viewer\\ImagingDevices.exe"
+    },
+    "learned_apps": {}
+}

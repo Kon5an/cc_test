@@ -1,0 +1,122 @@
+{
+    "settings": {
+        "window_width": 600,
+        "window_height": 450,
+        "font_family": "Microsoft YaHei",
+        "font_size": 10,
+        "log_max_lines": 100
+    },
+    "apps": {
+        "notepad": {
+            "name": "记事本",
+            "path": "notepad.exe"
+        },
+        "calculator": {
+            "name": "计算器",
+            "path": "calc.exe"
+        },
+        "cmd": {
+            "name": "命令提示符",
+            "path": "cmd.exe"
+        },
+        "explorer": {
+            "name": "文件资源管理器",
+            "path": "explorer.exe"
+        },
+        "clock": {
+            "name": "时钟",
+            "path": "timedate.cpl"
+        },
+        "control": {
+            "name": "控制面板",
+            "path": "control.exe"
+        },
+        "devmgmt": {
+            "name": "设备管理器",
+            "path": "devmgmt.msc"
+        },
+        "diskmgmt": {
+            "name": "磁盘管理",
+            "path": "diskmgmt.msc"
+        },
+        "taskmgr": {
+            "name": "任务管理器",
+            "path": "taskmgr.exe"
+        },
+        "regedit": {
+            "name": "注册表编辑器",
+            "path": "regedit.exe"
+        },
+        "msconfig": {
+            "name": "系统配置",
+            "path": "msconfig.exe"
+        },
+        "mspaint": {
+            "name": "画图",
+            "path": "mspaint.exe"
+        },
+        "wordpad": {
+            "name": "写字板",
+            "path": "wordpad.exe"
+        },
+        "magnify": {
+            "name": "放大镜",
+            "path": "magnify.exe"
+        },
+        "osk": {
+            "name": "屏幕键盘",
+            "path": "osk.exe"
+        },
+        "mstsc": {
+            "name": "远程桌面连接",
+            "path": "mstsc.exe"
+        },
+        "eventvwr": {
+            "name": "事件查看器",
+            "path": "eventvwr.msc"
+        },
+        "services": {
+            "name": "服务",
+            "path": "services.msc"
+        },
+        "secpol": {
+            "name": "本地安全策略",
+            "path": "secpol.msc"
+        },
+        "compmgmt": {
+            "name": "计算机管理",
+            "path": "compmgmt.msc"
+        }
+    },
+    "auto_apps": {
+        "BandiView": "D:\\Software\\System_Util\\BandiView\\BandiView.exe",
+        "ATK HUB3.1.5": "C:\\Program Files\\ATK HUB\\ATK HUB.exe",
+        "DataGrip": "D:\\Software\\IoT_Tools\\DataGrip 2025.3.5\\bin\\datagrip64.exe",
+        "DBeaver": "D:\\Software\\IoT_Tools\\DBeaver\\dbeaver.exe",
+        "Mozilla Firefox": "C:\\Program Files\\Mozilla Firefox\\firefox.exe",
+        "PremiumSoft Navicat Premium Lite": "D:\\Software\\IoT_Tools\\Navicat Premium Lite 17\\navicat.exe",
+        "PyCharm": "D:\\Software\\Dev_Core\\PyCharm 2025.3.3\\bin\\pycharm64.exe",
+        "SQLyog Community 13.3": "D:\\Software\\IoT_Tools\\SQLyog Community\\SQLyogCommunity.exe",
+        "雀魂麻将": "D:\\Games\\Steam\\steamapps\\common\\MahjongSoul\\Jantama_MahjongSoul.exe",
+        "Godot Engine": "D:\\Games\\Steam\\steamapps\\common\\Godot Engine\\godot.windows.opt.tools.64.exe",
+        "Dota 2": "D:\\Games\\Steam\\steamapps\\common\\dota 2 beta\\game\\bin\\win64\\dota2.exe",
+        "Slay the Spire": "D:\\Games\\Steam\\steamapps\\common\\SlayTheSpire\\SlayTheSpire.exe",
+        "TEAM R2R Sphere Manager": "C:\\Program Files\\TEAM R2R\\Sphere Manager\\SphereManager.exe",
+        "CC Switch": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\CC Switch\\cc-switch.exe",
+        "夸克网盘": "D:\\Software\\System_Util\\Quark\\quark.exe",
+        "Notion": "C:\\Users\\Administrator\\AppData\\Local\\Programs\\Notion\\Notion.exe",
+        "Obsidian": "D:\\Software\\Office\\Obsidian\\Obsidian.exe",
+        "雷电模拟器": "D:\\Games\\Local_Games\\LDPlayer9\\dnplayer.exe",
+        "QQ": "D:\\Software\\Office\\QQ\\QQ.exe",
+        "WeGame": "D:\\Games\\WeGame\\wegame.exe",
+        "AntiCheatExpert": "C:\\Program Files\\AntiCheatExpert\\ACE-Service64.exe",
+        "Calibre2": "C:\\Program Files\\Calibre2\\calibre-complete.exe",
+        "Internet Explorer": "C:\\Program Files (x86)\\Internet Explorer\\ExtExport.exe",
+        "JetBrains": "C:\\Program Files\\JetBrains\\ETW Host\\16\\JetBrains.Etw.Collector.Host.exe",
+        "ldplayer9box": "C:\\Program Files\\ldplayer9box\\VBoxAutostartSvc.exe",
+        "nodejs": "C:\\Program Files\\nodejs\\node.exe",
+        "Battle.net": "C:\\Program Files (x86)\\Battle.net\\Battle.net Launcher.exe",
+        "yxq_nethelper": "C:\\Program Files (x86)\\yxq_nethelper\\XY_YXQ_Nethelper.exe"
+    },
+    "learned_apps": {}
+}

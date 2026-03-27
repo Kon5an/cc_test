@@ -1,0 +1,17 @@
+# QuickCommand Pro - 依赖声明
+# Python 3.8+ 推荐
+
+# 核心依赖（Python标准库，无需安装）
+# os, sys, json, re, subprocess, threading, tempfile, glob, shutil
+# pathlib, typing, dataclasses, datetime, logging, atexit
+# tkinter (GUI)
+
+# Windows 平台依赖
+pywin32>=305; sys_platform == 'win32'
+
+# 打包工具（开发时使用）
+pyinstaller>=6.0.0
+
+# 可选：代码质量工具（开发时使用）
+# ruff>=0.1.0
+# mypy>=1.0.0

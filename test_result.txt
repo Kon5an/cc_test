@@ -1,0 +1,3 @@
+'IDEA' -> action=, target=
+'D' -> action=, target=
+'D:' -> action=, target=
